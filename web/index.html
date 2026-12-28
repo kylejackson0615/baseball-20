@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Baseball 20</title>
+<meta name="claude:search" content="A baseball twenty-questions guessing game. The page secretly picks a real major league player; you type yes/no questions about teams, positions, decades, awards and statistics, then guess his name within 20 turns. Night-game ballpark look with a scoreboard line score. Similar to Twenty Questions or a sports trivia guessing game.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="bar">
+  <button id="brand" class="brand" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M5.2 4.2c3 4.6 3 11 0 15.6M18.8 4.2c-3 4.6-3 11 0 15.6"/></svg><span data-title>Baseball 20</span></button>
+  <span id="who" class="who"></span>
+</header>
+
+<main id="home" hidden>
+  <section class="hero">
+    <svg class="park" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060d1f"/><stop offset="1" stop-color="#16305c"/></linearGradient>
+        <linearGradient id="turf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4468"/><stop offset="1" stop-color="#0d2140"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#dbe9ff" stop-opacity=".55"/><stop offset="1" stop-color="#dbe9ff" stop-opacity="0"/></radialGradient>
+        <g id="tower"><path d="M-5 0h10l5 190h-20z" fill="#0a1730"/><rect x="-46" y="-62" width="92" height="62" rx="3" fill="#0a1730"/><g fill="#eef5ff"><circle cx="-31" cy="-46" r="8"/><circle cx="-10" cy="-46" r="8"/><circle cx="11" cy="-46" r="8"/><circle cx="32" cy="-46" r="8"/><circle cx="-31" cy="-18" r="8"/><circle cx="-10" cy="-18" r="8"/><circle cx="11" cy="-18" r="8"/><circle cx="32" cy="-18" r="8"/></g><circle cy="-32" r="150" fill="url(#glow)"/></g>
+      </defs>
+      <rect width="1200" height="620" fill="url(#sky)"/>
+      <g class="lamps"><use href="#tower" x="1120" y="150"/><use href="#tower" x="940" y="120"/><use href="#tower" x="760" y="100"/></g>
+      <path d="M0 268C250 205 420 188 600 188s350 17 600 80v110H0z" fill="#0c1b38"/>
+      <path d="M0 300C250 235 420 218 600 218s350 17 600 82M0 334C250 268 420 250 600 250s350 18 600 84" fill="none" stroke="#24426f" stroke-width="7" stroke-dasharray="3 9"/>
+      <path d="M0 372C250 300 420 284 600 284s350 16 600 88v248H0z" fill="#0a2444"/>
+      <path d="M0 396C250 322 420 304 600 304s350 18 600 92v224H0z" fill="url(#turf)"/>
+      <path d="M600 372 890 500 600 640 310 500z" fill="#7a4a35"/><path d="M600 398 822 500 600 606 378 500z" fill="#1a3f61"/>
+      <ellipse cx="600" cy="494" rx="42" ry="15" fill="#8f5a41"/><path d="M590 492h20" stroke="#fff" stroke-width="4"/>
+      <path d="M600 640-40 352M600 640l640-288" stroke="#fff" stroke-opacity=".75" stroke-width="4" fill="none"/>
+      <g fill="#fff"><path d="m600 376 14 7-14 7-14-7zM878 492l14 7-14 7-14-7zM322 492l14 7-14 7-14-7z"/></g>
+    </svg>
+    <div class="intro"><h1 data-title>Baseball 20</h1><p id="tagline"></p></div>
+    <form id="setup" class="setup" novalidate>
+      <div id="resume" class="resume" hidden><p id="resumeText"></p><button type="button" id="resumeBtn" class="btn light">Resume game</button></div>
+      <fieldset><legend>Player category</legend><div class="opts three" id="category"></div></fieldset>
+      <fieldset id="eraBox" hidden><legend>Decade</legend><div class="opts decades" id="decade"></div><p class="hint">He qualifies if he played at least one game in that decade.</p></fieldset>
+      <fieldset id="teamBox" hidden><legend><label for="team">Team</label></legend><select id="team"></select><p class="hint" id="teamHint">He qualifies if he played at least one major league game for that franchise, in any era and under any of its names.</p></fieldset>
+      <fieldset id="teamEraBox" hidden><legend>Era with that team</legend><div class="opts decades" id="teamEra"></div><p class="hint">He qualifies if he played at least one major league game for that franchise in those years. What he did elsewhere doesn't count.</p></fieldset>
+      <fieldset><legend>Difficulty</legend><div class="opts four" id="difficulty"></div><p class="hint" id="levelHint"></p></fieldset>
+      <fieldset><legend>Mode</legend><div class="opts two" id="mode"></div><p class="hint" id="modeHint"></p></fieldset>
+      <div class="go"><button class="btn red" id="play" type="submit">Play</button><p id="poolText" role="status"></p></div>
+      <div id="replace" class="notice" hidden><p>You have a game in progress. Starting a new one drops it, and it won't count in your statistics.</p><button type="button" class="btn red" id="replaceYes">Start new game</button> <button type="button" class="btn" id="replaceNo">Keep my game</button></div>
+      <p id="setupError" class="error" role="alert"></p>
+    </form>
+  </section>
+
+  <section class="band stats" aria-labelledby="statsH"><h2 id="statsH">Your statistics</h2><p class="hint" id="statsNote"></p><div id="stats"></div></section>
+
+  <section class="band split">
+    <div><h2>How it works</h2>
+      <ul class="rules">
+        <li>Type any factual yes/no question. Each answered question costs one turn, and so does each player guess.</li>
+        <li>Unclear or unsupported questions are free. You get a chance to rephrase.</li>
+        <li>After turn 20 you get one free final guess.</li>
+        <li>Short forms work: "Pitcher?", "Yankees?", "500 HR?". The question it understood is shown with the answer. If there is a typo, or it could mean two things, it asks what you meant first, for free.</li>
+        <li>You can guess any major leaguer, whatever category you picked. Use his actual name, not a nickname. If it looks misspelled, you get a suggestion to confirm before a turn is used.</li>
+        <li>A wrong guess you type costs a turn and the game goes on. Random Guess names a random player from your pool and ends the game, right or wrong. Give Up ends it as a loss.</li>
+      </ul>
+      <details><summary>How questions are read</summary>
+        <ul class="rules">
+          <li>"Is he a shortstop?" is Yes if it was his main position or at least 20% of his games. "Did he ever play shortstop?" counts a single game.</li>
+          <li>A pitcher has pitched in 20 or more games. A hitter has 50 or more games at another position, or isn't a pitcher. Two-way players are both, and can come up in either category.</li>
+          <li>"Is he a starting pitcher?" is Yes if that was his main role or at least 25% of his games pitched. "Primarily" means more than half. "Did he ever start?" counts a single game.</li>
+          <li>Going from starting to relieving, or the other way, takes at least two seasons mainly in each role.</li>
+          <li>"Is he a designated hitter?" is Yes at 20% of his games. "Full-time" means more than half. The position began in 1973.</li>
+          <li>Nationality questions check where he was born. "Is he Dominican?" means born in the Dominican Republic. Puerto Rico is separate from the United States.</li>
+          <li>"Did he play for the Padres before the Rays?" compares the first game for each team, so going back to a team later doesn't change it. It is No if he missed either team.</li>
+          <li>Statistics are regular season unless you say postseason. A traded player's season is added up across teams.</li>
+          <li>Season batting averages need 300 at-bats, and season ERAs need 100 innings (fewer in 2020; for batting, also before 1884).</li>
+          <li>"All-Star 10 times" counts seasons, not games. MVP includes the Chalmers Award and the 1920s League Award.</li>
+          <li>City names follow the years a team played there, so the Brooklyn Dodgers and the Los Angeles Dodgers are different questions. "Dodgers" covers both.</li>
+          <li>League and division questions use the division each team was in that season. Divisions began in 1969, so earlier seasons never count.</li>
+          <li>"Most of his career" and "primarily a Dodger" mean more regular-season games with that franchise, league or division than with any other, even if it was under half. "Majority" and "more than half" mean over 50%, so exactly half is a No.</li>
+          <li>"Only" covers every season. The Negro Leagues of 1920 to 1948 count as their own league, so Willie Mays and Jackie Robinson did not play only in the National League.</li>
+          <li>"In both leagues" means the American and the National.</li>
+          <li>"After turning 40" uses his birthday and the date of his last game. When only the season is known and it could go either way, the question is declined.</li>
+          <li>Leading the league includes ties. A no-hitter counts if he pitched all of it.</li>
+          <li>"An MVP with the Angels" checks his team in the season he won it. If he played for two clubs that season and the records can't tell which, that award isn't credited to either.</li>
+          <li>"An award" means MVP, Cy Young, Rookie of the Year, Gold Glove, Silver Slugger or World Series MVP. Ask about All-Star seasons and titles by name.</li>
+          <li>"Active" means he hasn't retired from professional baseball. A free agent, or a player in Japan or the minors, is active. "Is he currently on a team?" is separate: it is Yes only if he is on a major league 40-man roster now.</li>
+          <li>Current league and division questions need a player with a major league team now. Otherwise they are declined for free.</li>
+          <li>The left side of the infield is third base and shortstop, the right side is first and second base, and up the middle is catcher, second base, shortstop and center field. One game at any of them counts.</li>
+          <li>"The Angels, Rangers or Athletics" needs one of them. "And" or "both" needs all of them.</li>
+          <li>"Did he play in the playoffs with the Yankees?" needs a postseason game for them. "Did he play for the Yankees in a season they made the playoffs?" needs only a regular-season game that year.</li>
+          <li>"The last five years" means the five most recent seasons in the records, and the years used are shown with the answer.</li>
+          <li>A season with a team is a year with at least one regular-season game for that franchise. It counts once, however often he came and went.</li>
+          <li>Being sold, claimed off waivers or signed is not being traded. Only recorded trades count as trades.</li>
+          <li>If the records are incomplete, the game says so and charges nothing.</li>
+        </ul></details>
+    </div>
+    <div><h2>Players and data</h2><div id="data"></div>
+      <div id="account"></div></div>
+  </section>
+</main>
+
+<main id="game" hidden>
+  <section class="board" aria-label="Scoreboard">
+    <div class="count"><span id="left" class="digits">20</span><span id="leftLabel">turns left</span></div>
+    <ol id="line" class="line" aria-hidden="true"></ol>
+    <p class="chips" id="chips"></p>
+  </section>
+  <div class="field">
+    <div class="mystery" aria-hidden="true"><svg viewBox="0 0 240 250"><path d="M120 6 234 120 120 234 6 120z" fill="none" stroke="#2f4f7e" stroke-width="3"/><path d="M38 214c5-37 32-55 82-55s77 18 82 55z" fill="#1c365f"/><path d="M106 134h28v32c0 10-28 10-28 0z" fill="#16294a"/><ellipse cx="120" cy="104" rx="35" ry="42" fill="#24426f"/><path d="M82 92c0-32 16-47 38-47s38 15 38 47c-22-9-54-9-76 0z" fill="#d3222f"/><path d="M84 92c22-9 60-9 90 3-4 7-14 8-22 6-20-6-44-6-66 0z" fill="#a81824"/><circle cx="120" cy="68" r="10" fill="#fff"/><text x="120" y="196" class="q">?</text></svg></div>
+    <div class="play">
+      <section id="finalBand" class="final" hidden><h1>One final guess</h1><p>Your 20 turns are used. This guess is free. Name him and you win; miss and the app wins.</p></section>
+      <form id="askForm" autocomplete="off"><label for="question">Ask a yes/no question</label><div class="row"><input id="question" maxlength="200" autocapitalize="sentences" enterkeyhint="send" placeholder="Did he ever play for the Red Sox?"><button class="btn light" id="askBtn">Ask</button></div></form>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <button type="button" class="btn red wide" id="openGuess" aria-expanded="false" aria-controls="guessForm">Guess the player</button>
+      <form id="guessForm" autocomplete="off" hidden><label for="name">Player's first and last name</label><div class="row"><input id="name" maxlength="80" autocapitalize="words" spellcheck="false" enterkeyhint="go"><button class="btn red" id="guessBtn">Submit guess</button></div><p class="hint" id="guessHint">A guess costs one turn.</p></form>
+      <div class="ends" role="group" aria-label="End the game"><button type="button" class="btn" id="randomBtn">Random Guess</button><button type="button" class="btn" id="giveUpBtn">Give Up</button><p class="hint">Both end the game.</p></div>
+      <h2 class="logH" id="logH">History</h2>
+      <ol id="log" class="log" tabindex="0" aria-labelledby="logH"></ol>
+      <p id="said" class="sr" aria-live="assertive"></p>
+      <button type="button" class="link" id="leave">Back to home. Your game is saved.</button>
+    </div>
+  </div>
+</main>
+
+<main id="result" hidden>
+  <section class="reveal">
+    <div class="portrait" id="portrait"></div>
+    <div><p id="outcome" class="outcome"></p><h1 id="rname" tabindex="-1"></h1><a id="bref" class="bref" target="_blank" rel="noopener noreferrer" hidden>Baseball-Reference Player Page <span aria-hidden="true">↗</span></a><p id="rturns" class="rturns"></p>
+      <div class="acts"><button class="btn red" id="again">Play Again</button><button class="btn" id="toHome">Home</button></div>
+      <p class="error" id="againError" role="alert"></p>
+      <details class="mylog"><summary>Your questions and guesses</summary><ol id="rlog" class="log open"></ol></details></div>
+  </section>
+</main>
+
+<main id="loading"><p>Loading the player data.</p></main>
+<footer class="foot"><p id="source"></p><p>Not affiliated with or endorsed by Major League Baseball.</p></footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3562 @@
+{
+ "counts": {
+  "existing": 48,
+  "lahmanPlayers": 23603,
+  "matched": 48,
+  "added": 23555,
+  "heldBack": 0,
+  "keptWithoutLahman": 0,
+  "keptFromEarlierImport": 0,
+  "total": 23603
+ },
+ "matched": [
+  {
+   "lahmanId": "aaronha01",
+   "id": "mlb-110001",
+   "name": "Hank Aaron",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "abbotji01",
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "abreubo01",
+   "id": "mlb-110029",
+   "name": "Bobby Abreu",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "ankieri01",
+   "id": "mlb-150449",
+   "name": "Rick Ankiel",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "ansonca01",
+   "id": "mlb-110284",
+   "name": "Cap Anson",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "appieke01",
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "beltrad01",
+   "id": "mlb-134181",
+   "name": "Adrian Beltré",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "bergmo01",
+   "id": "mlb-110894",
+   "name": "Moe Berg",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "brownpe01",
+   "id": "mlb-111610",
+   "name": "Pete Browning",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "carewro01",
+   "id": "mlb-111986",
+   "name": "Rod Carew",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "eckerde01",
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "gaedeed01",
+   "id": "mlb-114507",
+   "name": "Eddie Gaedel",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "gibsobo01",
+   "id": "mlb-114756",
+   "name": "Bob Gibson",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "gracema01",
+   "id": "mlb-115007",
+   "name": "Mark Grace",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "grahamo01",
+   "id": "mlb-115018",
+   "name": "Moonlight Graham",
+   "how": "name, debut date and club (birth dates differ)"
+  },
+  {
+   "lahmanId": "greenpu01",
+   "id": "mlb-115084",
+   "name": "Pumpsie Green",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "griffke02",
+   "id": "mlb-115135",
+   "name": "Ken Griffey Jr.",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "gwynnto01",
+   "id": "mlb-115270",
+   "name": "Tony Gwynn",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "hernafe02",
+   "id": "mlb-433587",
+   "name": "Félix Hernández",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "jeterde01",
+   "id": "mlb-116539",
+   "name": "Derek Jeter",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "johnsra05",
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "johnswa01",
+   "id": "mlb-116635",
+   "name": "Walter Johnson",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "kiescbr01",
+   "id": "mlb-117044",
+   "name": "Brooks Kieschnick",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "koufasa01",
+   "id": "mlb-117277",
+   "name": "Sandy Koufax",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "loftoke01",
+   "id": "mlb-117863",
+   "name": "Kenny Lofton",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "lolicmi01",
+   "id": "mlb-117875",
+   "name": "Mickey Lolich",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "mayswi01",
+   "id": "mlb-118495",
+   "name": "Willie Mays",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "mccutan01",
+   "id": "mlb-457705",
+   "name": "Andrew McCutchen",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "mossido01",
+   "id": "mlb-119448",
+   "name": "Don Mossi",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "nuxhajo01",
+   "id": "mlb-119872",
+   "name": "Joe Nuxhall",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "ohtansh01",
+   "id": "mlb-660271",
+   "name": "Shohei Ohtani",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "pikeli01",
+   "id": "mlb-120577",
+   "name": "Lip Pike",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "quiseda01",
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "radboch01",
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "riverma01",
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "robinja02",
+   "id": "mlb-121314",
+   "name": "Jackie Robinson",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "rosenal01",
+   "id": "mlb-121461",
+   "name": "Al Rosen",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "ruthba01",
+   "id": "mlb-121578",
+   "name": "Babe Ruth",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "ryanno01",
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "sabatcc01",
+   "id": "mlb-282332",
+   "name": "CC Sabathia",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "stiebda01",
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "suzukic01",
+   "id": "mlb-400085",
+   "name": "Ichiro Suzuki",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "troutmi01",
+   "id": "mlb-545361",
+   "name": "Mike Trout",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "ueckebo01",
+   "id": "mlb-123546",
+   "name": "Bob Uecker",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "wagneho01",
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "whitede01",
+   "id": "mlb-124175",
+   "name": "Deacon White",
+   "how": "name, debut date and club (birth dates differ)"
+  },
+  {
+   "lahmanId": "woodjo02",
+   "id": "mlb-124535",
+   "name": "Joe Wood",
+   "how": "name and birth date"
+  },
+  {
+   "lahmanId": "youngcy01",
+   "id": "mlb-124692",
+   "name": "Cy Young",
+   "how": "name and birth date"
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "mlb-110284",
+   "name": "Cap Anson",
+   "field": "batting 1894 G",
+   "kept": 83,
+   "lahman": 84
+  },
+  {
+   "id": "mlb-110284",
+   "name": "Cap Anson",
+   "field": "batting 1894 AB",
+   "kept": 340,
+   "lahman": 343
+  },
+  {
+   "id": "mlb-110284",
+   "name": "Cap Anson",
+   "field": "batting 1894 R",
+   "kept": 82,
+   "lahman": 85
+  },
+  {
+   "id": "mlb-110284",
+   "name": "Cap Anson",
+   "field": "batting 1894 H",
+   "kept": 132,
+   "lahman": 133
+  },
+  {
+   "id": "mlb-110284",
+   "name": "Cap Anson",
+   "field": "batting 1894 2B",
+   "kept": 28,
+   "lahman": 29
+  },
+  {
+   "id": "mlb-110284",
+   "name": "Cap Anson",
+   "field": "batting 1894 RBI",
+   "kept": 99,
+   "lahman": 100
+  },
+  {
+   "id": "mlb-110894",
+   "name": "Moe Berg",
+   "field": "batting 1928 R",
+   "kept": 24,
+   "lahman": 25
+  },
+  {
+   "id": "mlb-111986",
+   "name": "Rod Carew",
+   "field": "country",
+   "kept": "Panama Canal Zone",
+   "lahman": "USA"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "pitching 1978 ER",
+   "kept": 90,
+   "lahman": 89
+  },
+  {
+   "id": "mlb-114756",
+   "name": "Bob Gibson",
+   "field": "batting 1962 G",
+   "kept": 43,
+   "lahman": 42
+  },
+  {
+   "id": "mlb-115018",
+   "name": "Moonlight Graham",
+   "field": "born",
+   "kept": "1876-11-12",
+   "lahman": "1877-11-12"
+  },
+  {
+   "id": "mlb-116635",
+   "name": "Walter Johnson",
+   "field": "batting 1912 G",
+   "kept": 56,
+   "lahman": 55
+  },
+  {
+   "id": "mlb-116635",
+   "name": "Walter Johnson",
+   "field": "batting 1913 G",
+   "kept": 55,
+   "lahman": 54
+  },
+  {
+   "id": "mlb-116635",
+   "name": "Walter Johnson",
+   "field": "batting 1916 G",
+   "kept": 59,
+   "lahman": 58
+  },
+  {
+   "id": "mlb-116635",
+   "name": "Walter Johnson",
+   "field": "batting 1921 G",
+   "kept": 39,
+   "lahman": 38
+  },
+  {
+   "id": "mlb-116635",
+   "name": "Walter Johnson",
+   "field": "pitching 1907 SO",
+   "kept": 70,
+   "lahman": 71
+  },
+  {
+   "id": "mlb-116635",
+   "name": "Walter Johnson",
+   "field": "pitching 1923 OUTS",
+   "kept": 783,
+   "lahman": 784
+  },
+  {
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "field": "pitching 1882 G",
+   "kept": 55,
+   "lahman": 54
+  },
+  {
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "field": "pitching 1882 GS",
+   "kept": 52,
+   "lahman": 51
+  },
+  {
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "field": "pitching 1882 L",
+   "kept": 20,
+   "lahman": 19
+  },
+  {
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "field": "pitching 1882 OUTS",
+   "kept": 1422,
+   "lahman": 1398
+  },
+  {
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "field": "pitching 1882 ER",
+   "kept": 110,
+   "lahman": 109
+  },
+  {
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "field": "pitching 1882 CG",
+   "kept": 51,
+   "lahman": 50
+  },
+  {
+   "id": "mlb-120867",
+   "name": "Old Hoss Radbourn",
+   "field": "pitching 1884 W",
+   "kept": 59,
+   "lahman": 60
+  },
+  {
+   "id": "mlb-121314",
+   "name": "Jackie Robinson",
+   "field": "batting 1945 G",
+   "kept": 37,
+   "lahman": 36
+  },
+  {
+   "id": "mlb-121314",
+   "name": "Jackie Robinson",
+   "field": "batting 1945 AB",
+   "kept": 133,
+   "lahman": 129
+  },
+  {
+   "id": "mlb-121314",
+   "name": "Jackie Robinson",
+   "field": "batting 1945 R",
+   "kept": 28,
+   "lahman": 27
+  },
+  {
+   "id": "mlb-121314",
+   "name": "Jackie Robinson",
+   "field": "batting 1945 RBI",
+   "kept": 31,
+   "lahman": 30
+  },
+  {
+   "id": "mlb-121578",
+   "name": "Babe Ruth",
+   "field": "batting 1916 G",
+   "kept": 68,
+   "lahman": 67
+  },
+  {
+   "id": "mlb-121578",
+   "name": "Babe Ruth",
+   "field": "batting 1920 AB",
+   "kept": 458,
+   "lahman": 457
+  },
+  {
+   "id": "mlb-121578",
+   "name": "Babe Ruth",
+   "field": "batting 1926 RBI",
+   "kept": 146,
+   "lahman": 150
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1897 G",
+   "kept": 61,
+   "lahman": 62
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1897 AB",
+   "kept": 237,
+   "lahman": 242
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1897 R",
+   "kept": 37,
+   "lahman": 38
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1897 H",
+   "kept": 83,
+   "lahman": 81
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1897 2B",
+   "kept": 17,
+   "lahman": 18
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1897 SB",
+   "kept": 19,
+   "lahman": 20
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1898 H",
+   "kept": 180,
+   "lahman": 176
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1899 G",
+   "kept": 147,
+   "lahman": 148
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1899 AB",
+   "kept": 571,
+   "lahman": 575
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1899 R",
+   "kept": 98,
+   "lahman": 100
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1899 H",
+   "kept": 197,
+   "lahman": 196
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1899 2B",
+   "kept": 43,
+   "lahman": 45
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1899 RBI",
+   "kept": 113,
+   "lahman": 114
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1901 H",
+   "kept": 196,
+   "lahman": 194
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1902 H",
+   "kept": 177,
+   "lahman": 176
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1904 G",
+   "kept": 133,
+   "lahman": 132
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1906 G",
+   "kept": 143,
+   "lahman": 142
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1909 G",
+   "kept": 138,
+   "lahman": 137
+  },
+  {
+   "id": "mlb-123784",
+   "name": "Honus Wagner",
+   "field": "batting 1916 G",
+   "kept": 124,
+   "lahman": 123
+  },
+  {
+   "id": "mlb-124175",
+   "name": "Deacon White",
+   "field": "born",
+   "kept": "1847-12-07",
+   "lahman": "1847-12-02"
+  },
+  {
+   "id": "mlb-124535",
+   "name": "Joe Wood",
+   "field": "batting 1913 G",
+   "kept": 25,
+   "lahman": 24
+  },
+  {
+   "id": "mlb-124535",
+   "name": "Joe Wood",
+   "field": "batting 1914 G",
+   "kept": 23,
+   "lahman": 21
+  },
+  {
+   "id": "mlb-124535",
+   "name": "Joe Wood",
+   "field": "batting 1915 G",
+   "kept": 31,
+   "lahman": 29
+  },
+  {
+   "id": "mlb-124535",
+   "name": "Joe Wood",
+   "field": "batting 1921 G",
+   "kept": 67,
+   "lahman": 66
+  },
+  {
+   "id": "mlb-124535",
+   "name": "Joe Wood",
+   "field": "pitching 1914 SV",
+   "kept": 0,
+   "lahman": 1
+  },
+  {
+   "id": "mlb-124692",
+   "name": "Cy Young",
+   "field": "pitching 1893 W",
+   "kept": 34,
+   "lahman": 33
+  },
+  {
+   "id": "mlb-124692",
+   "name": "Cy Young",
+   "field": "pitching 1893 SV",
+   "kept": 1,
+   "lahman": 2
+  },
+  {
+   "id": "mlb-124692",
+   "name": "Cy Young",
+   "field": "pitching 1900 W",
+   "kept": 19,
+   "lahman": 20
+  },
+  {
+   "id": "mlb-124692",
+   "name": "Cy Young",
+   "field": "pitching 1900 L",
+   "kept": 19,
+   "lahman": 18
+  }
+ ],
+ "heldBack": [],
+ "possibleDuplicates": [],
+ "impossible": [],
+ "filled": [
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1989"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1990"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1991"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1992"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1993"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1994"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1995"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1995"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1996"
+  },
+  {
+   "id": "mlb-110009",
+   "name": "Jim Abbott",
+   "field": "batting 1998"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1989"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1990"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1991"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1992"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1993"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1994"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1995"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1996"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1998"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 1999"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 2003"
+  },
+  {
+   "id": "mlb-110293",
+   "name": "Kevin Appier",
+   "field": "batting 2004"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1975"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1976"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1977"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1978"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1979"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1980"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1981"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1982"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1983"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1984"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1987"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1988"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1989"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1990"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1991"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1992"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1993"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1994"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1995"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1997"
+  },
+  {
+   "id": "mlb-113726",
+   "name": "Dennis Eckersley",
+   "field": "batting 1998"
+  },
+  {
+   "id": "mlb-433587",
+   "name": "Félix Hernández",
+   "field": "batting 2005"
+  },
+  {
+   "id": "mlb-433587",
+   "name": "Félix Hernández",
+   "field": "batting 2017"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1989"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1990"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1991"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1992"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1994"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1995"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1996"
+  },
+  {
+   "id": "mlb-116615",
+   "name": "Randy Johnson",
+   "field": "batting 1997"
+  },
+  {
+   "id": "mlb-117875",
+   "name": "Mickey Lolich",
+   "field": "batting 1973"
+  },
+  {
+   "id": "mlb-117875",
+   "name": "Mickey Lolich",
+   "field": "batting 1974"
+  },
+  {
+   "id": "mlb-117875",
+   "name": "Mickey Lolich",
+   "field": "batting 1975"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1979"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1980"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1981"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1982"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1983"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1984"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1985"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1986"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1987"
+  },
+  {
+   "id": "mlb-120858",
+   "name": "Dan Quisenberry",
+   "field": "batting 1988"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 1995"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 1996"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 1997"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 1998"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 1999"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2000"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2001"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2002"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2003"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2004"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2005"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2007"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2008"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2011"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2012"
+  },
+  {
+   "id": "mlb-121250",
+   "name": "Mariano Rivera",
+   "field": "batting 2013"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1974"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1975"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1976"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1977"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1978"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1979"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1989"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1990"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1991"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1992"
+  },
+  {
+   "id": "mlb-121597",
+   "name": "Nolan Ryan",
+   "field": "batting 1993"
+  },
+  {
+   "id": "mlb-282332",
+   "name": "CC Sabathia",
+   "field": "batting 2018"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1982"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1983"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1984"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1985"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1989"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1990"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1991"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1992"
+  },
+  {
+   "id": "mlb-122791",
+   "name": "Dave Stieb",
+   "field": "batting 1993"
+  }
+ ],
+ "people": {
+  "matched": 48,
+  "added": 23555,
+  "review": 0,
+  "source only": 922
+ },
+ "source": {
+  "importedAt": "2026-12-28T02:40:11.428Z",
+  "database": "/tmp/imp2.db",
+  "tables": [
+   {
+    "table": "AllstarFull",
+    "file": "AllstarFull.csv",
+    "stored": "lahman_allstarfull",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "gameNum",
+      "type": "INTEGER"
+     },
+     {
+      "name": "gameID",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "GP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "startingPos",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 6425,
+    "seasons": [
+     1933,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 6425,
+    "status": "same as before"
+   },
+   {
+    "table": "Appearances",
+    "file": "Appearances.csv",
+    "stored": "lahman_appearances",
+    "columns": [
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "G_all",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_batting",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_defense",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_p",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_c",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_1b",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_2b",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_3b",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_ss",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_lf",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_cf",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_rf",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_of",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_dh",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_ph",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G_pr",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 128512,
+    "seasons": [
+     1871,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 128512,
+    "status": "same as before"
+   },
+   {
+    "table": "AwardsManagers",
+    "file": "AwardsManagers.csv",
+    "stored": "lahman_awardsmanagers",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "awardID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "tie",
+      "type": "TEXT"
+     },
+     {
+      "name": "notes",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 232,
+    "seasons": [
+     1936,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 232,
+    "status": "same as before"
+   },
+   {
+    "table": "AwardsPlayers",
+    "file": "AwardsPlayers.csv",
+    "stored": "lahman_awardsplayers",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "awardID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "tie",
+      "type": "TEXT"
+     },
+     {
+      "name": "notes",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 12667,
+    "seasons": [
+     1877,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 12667,
+    "status": "same as before"
+   },
+   {
+    "table": "AwardsShareManagers",
+    "file": "AwardsShareManagers.csv",
+    "stored": "lahman_awardssharemanagers",
+    "columns": [
+     {
+      "name": "awardID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "pointsWon",
+      "type": "INTEGER"
+     },
+     {
+      "name": "pointsMax",
+      "type": "INTEGER"
+     },
+     {
+      "name": "votesFirst",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 539,
+    "seasons": [
+     1983,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 539,
+    "status": "same as before"
+   },
+   {
+    "table": "AwardsSharePlayers",
+    "file": "AwardsSharePlayers.csv",
+    "stored": "lahman_awardsshareplayers",
+    "columns": [
+     {
+      "name": "awardID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "pointsWon",
+      "type": "INTEGER"
+     },
+     {
+      "name": "pointsMax",
+      "type": "INTEGER"
+     },
+     {
+      "name": "votesFirst",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 7613,
+    "seasons": [
+     1911,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 7613,
+    "status": "same as before"
+   },
+   {
+    "table": "Batting",
+    "file": "Batting.csv",
+    "stored": "lahman_batting",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "stint",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "AB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "R",
+      "type": "INTEGER"
+     },
+     {
+      "name": "H",
+      "type": "INTEGER"
+     },
+     {
+      "name": "2B",
+      "type": "INTEGER"
+     },
+     {
+      "name": "3B",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HR",
+      "type": "INTEGER"
+     },
+     {
+      "name": "RBI",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "IBB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HBP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SH",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GIDP",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 128598,
+    "seasons": [
+     1871,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 128598,
+    "status": "same as before"
+   },
+   {
+    "table": "BattingPost",
+    "file": "BattingPost.csv",
+    "stored": "lahman_battingpost",
+    "columns": [
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "round",
+      "type": "TEXT"
+     },
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "AB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "R",
+      "type": "INTEGER"
+     },
+     {
+      "name": "H",
+      "type": "INTEGER"
+     },
+     {
+      "name": "2B",
+      "type": "INTEGER"
+     },
+     {
+      "name": "3B",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HR",
+      "type": "INTEGER"
+     },
+     {
+      "name": "RBI",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "IBB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HBP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SH",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GIDP",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 18687,
+    "seasons": [
+     1884,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 18687,
+    "status": "same as before"
+   },
+   {
+    "table": "CollegePlaying",
+    "file": "CollegePlaying.csv",
+    "stored": "lahman_collegeplaying",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "schoolID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 17687,
+    "seasons": [
+     1864,
+     2014
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 17687,
+    "status": "same as before"
+   },
+   {
+    "table": "Fielding",
+    "file": "Fielding.csv",
+    "stored": "lahman_fielding",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "stint",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "POS",
+      "type": "TEXT"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "InnOuts",
+      "type": "INTEGER"
+     },
+     {
+      "name": "PO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "A",
+      "type": "INTEGER"
+     },
+     {
+      "name": "E",
+      "type": "INTEGER"
+     },
+     {
+      "name": "DP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "PB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "WP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "ZR",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 174332,
+    "seasons": [
+     1871,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 174332,
+    "status": "same as before"
+   },
+   {
+    "table": "FieldingOF",
+    "file": "FieldingOF.csv",
+    "stored": "lahman_fieldingof",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "stint",
+      "type": "INTEGER"
+     },
+     {
+      "name": "Glf",
+      "type": "INTEGER"
+     },
+     {
+      "name": "Gcf",
+      "type": "INTEGER"
+     },
+     {
+      "name": "Grf",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 12028,
+    "seasons": [
+     1871,
+     1955
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 12028,
+    "status": "same as before"
+   },
+   {
+    "table": "FieldingOFsplit",
+    "file": "FieldingOFsplit.csv",
+    "stored": "lahman_fieldingofsplit",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "stint",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "POS",
+      "type": "TEXT"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "InnOuts",
+      "type": "INTEGER"
+     },
+     {
+      "name": "PO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "A",
+      "type": "INTEGER"
+     },
+     {
+      "name": "E",
+      "type": "INTEGER"
+     },
+     {
+      "name": "DP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "PB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "WP",
+      "type": "TEXT"
+     },
+     {
+      "name": "SB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "ZR",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 45147,
+    "seasons": [
+     1891,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 45147,
+    "status": "same as before"
+   },
+   {
+    "table": "FieldingPost",
+    "file": "FieldingPost.csv",
+    "stored": "lahman_fieldingpost",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "round",
+      "type": "TEXT"
+     },
+     {
+      "name": "POS",
+      "type": "TEXT"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "InnOuts",
+      "type": "INTEGER"
+     },
+     {
+      "name": "PO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "A",
+      "type": "INTEGER"
+     },
+     {
+      "name": "E",
+      "type": "INTEGER"
+     },
+     {
+      "name": "DP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "TP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "PB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CS",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 17934,
+    "seasons": [
+     1903,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 17934,
+    "status": "same as before"
+   },
+   {
+    "table": "HallOfFame",
+    "file": "HallOfFame.csv",
+    "stored": "lahman_halloffame",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearid",
+      "type": "INTEGER"
+     },
+     {
+      "name": "votedBy",
+      "type": "TEXT"
+     },
+     {
+      "name": "ballots",
+      "type": "INTEGER"
+     },
+     {
+      "name": "needed",
+      "type": "INTEGER"
+     },
+     {
+      "name": "votes",
+      "type": "INTEGER"
+     },
+     {
+      "name": "inducted",
+      "type": "TEXT"
+     },
+     {
+      "name": "category",
+      "type": "TEXT"
+     },
+     {
+      "name": "needed_note",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 6426,
+    "seasons": [
+     1936,
+     2026
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 6426,
+    "status": "same as before"
+   },
+   {
+    "table": "HomeGames",
+    "file": "HomeGames.csv",
+    "stored": "lahman_homegames",
+    "columns": [
+     {
+      "name": "yearkey",
+      "type": "INTEGER"
+     },
+     {
+      "name": "leaguekey",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamkey",
+      "type": "TEXT"
+     },
+     {
+      "name": "parkkey",
+      "type": "TEXT"
+     },
+     {
+      "name": "spanfirst",
+      "type": "TEXT"
+     },
+     {
+      "name": "spanlast",
+      "type": "TEXT"
+     },
+     {
+      "name": "games",
+      "type": "INTEGER"
+     },
+     {
+      "name": "openings",
+      "type": "INTEGER"
+     },
+     {
+      "name": "attendance",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 3303,
+    "seasons": [
+     1871,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 3303,
+    "status": "same as before"
+   },
+   {
+    "table": "Managers",
+    "file": "Managers.csv",
+    "stored": "lahman_managers",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "inseason",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "W",
+      "type": "INTEGER"
+     },
+     {
+      "name": "L",
+      "type": "INTEGER"
+     },
+     {
+      "name": "rank",
+      "type": "INTEGER"
+     },
+     {
+      "name": "plyrMgr",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 4410,
+    "seasons": [
+     1871,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 4410,
+    "status": "same as before"
+   },
+   {
+    "table": "ManagersHalf",
+    "file": "ManagersHalf.csv",
+    "stored": "lahman_managershalf",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "inseason",
+      "type": "INTEGER"
+     },
+     {
+      "name": "half",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "W",
+      "type": "INTEGER"
+     },
+     {
+      "name": "L",
+      "type": "INTEGER"
+     },
+     {
+      "name": "rank",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 93,
+    "seasons": [
+     1892,
+     1981
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 93,
+    "status": "same as before"
+   },
+   {
+    "table": "Parks",
+    "file": "Parks.csv",
+    "stored": "lahman_parks",
+    "columns": [
+     {
+      "name": "ID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "parkalias",
+      "type": "TEXT"
+     },
+     {
+      "name": "parkkey",
+      "type": "TEXT"
+     },
+     {
+      "name": "parkname",
+      "type": "TEXT"
+     },
+     {
+      "name": "city",
+      "type": "TEXT"
+     },
+     {
+      "name": "state",
+      "type": "TEXT"
+     },
+     {
+      "name": "country",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 345,
+    "seasons": [
+     null,
+     null
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 345,
+    "status": "same as before"
+   },
+   {
+    "table": "People",
+    "file": "People.csv",
+    "stored": "lahman_people",
+    "columns": [
+     {
+      "name": "ID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "birthYear",
+      "type": "INTEGER"
+     },
+     {
+      "name": "birthMonth",
+      "type": "INTEGER"
+     },
+     {
+      "name": "birthDay",
+      "type": "INTEGER"
+     },
+     {
+      "name": "birthCity",
+      "type": "TEXT"
+     },
+     {
+      "name": "birthCountry",
+      "type": "TEXT"
+     },
+     {
+      "name": "birthState",
+      "type": "TEXT"
+     },
+     {
+      "name": "deathYear",
+      "type": "INTEGER"
+     },
+     {
+      "name": "deathMonth",
+      "type": "INTEGER"
+     },
+     {
+      "name": "deathDay",
+      "type": "INTEGER"
+     },
+     {
+      "name": "deathCountry",
+      "type": "TEXT"
+     },
+     {
+      "name": "deathState",
+      "type": "TEXT"
+     },
+     {
+      "name": "deathCity",
+      "type": "TEXT"
+     },
+     {
+      "name": "nameFirst",
+      "type": "TEXT"
+     },
+     {
+      "name": "nameLast",
+      "type": "TEXT"
+     },
+     {
+      "name": "nameGiven",
+      "type": "TEXT"
+     },
+     {
+      "name": "weight",
+      "type": "INTEGER"
+     },
+     {
+      "name": "height",
+      "type": "INTEGER"
+     },
+     {
+      "name": "bats",
+      "type": "TEXT"
+     },
+     {
+      "name": "throws",
+      "type": "TEXT"
+     },
+     {
+      "name": "debut",
+      "type": "TEXT"
+     },
+     {
+      "name": "bbrefID",
+      "type": "TEXT"
+     },
+     {
+      "name": "finalGame",
+      "type": "TEXT"
+     },
+     {
+      "name": "retroID",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 24270,
+    "seasons": [
+     null,
+     null
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 24270,
+    "status": "same as before"
+   },
+   {
+    "table": "Pitching",
+    "file": "Pitching.csv",
+    "stored": "lahman_pitching",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "stint",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "W",
+      "type": "INTEGER"
+     },
+     {
+      "name": "L",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CG",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SHO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SV",
+      "type": "INTEGER"
+     },
+     {
+      "name": "IPouts",
+      "type": "INTEGER"
+     },
+     {
+      "name": "H",
+      "type": "INTEGER"
+     },
+     {
+      "name": "ER",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HR",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BAOpp",
+      "type": "REAL"
+     },
+     {
+      "name": "ERA",
+      "type": "REAL"
+     },
+     {
+      "name": "IBB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "WP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HBP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BK",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BFP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "R",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SH",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GIDP",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 57630,
+    "seasons": [
+     1871,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 57630,
+    "status": "same as before"
+   },
+   {
+    "table": "PitchingPost",
+    "file": "PitchingPost.csv",
+    "stored": "lahman_pitchingpost",
+    "columns": [
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "round",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "W",
+      "type": "INTEGER"
+     },
+     {
+      "name": "L",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CG",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SHO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SV",
+      "type": "INTEGER"
+     },
+     {
+      "name": "IPouts",
+      "type": "INTEGER"
+     },
+     {
+      "name": "H",
+      "type": "INTEGER"
+     },
+     {
+      "name": "ER",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HR",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BAOpp",
+      "type": "REAL"
+     },
+     {
+      "name": "ERA",
+      "type": "REAL"
+     },
+     {
+      "name": "IBB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "WP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HBP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BK",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BFP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "R",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SH",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "GIDP",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 7474,
+    "seasons": [
+     1884,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 7474,
+    "status": "same as before"
+   },
+   {
+    "table": "Salaries",
+    "file": "Salaries.csv",
+    "stored": "lahman_salaries",
+    "columns": [
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "playerID",
+      "type": "TEXT"
+     },
+     {
+      "name": "salary",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 26428,
+    "seasons": [
+     1985,
+     2016
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 26428,
+    "status": "same as before"
+   },
+   {
+    "table": "Schools",
+    "file": "Schools.csv",
+    "stored": "lahman_schools",
+    "columns": [
+     {
+      "name": "schoolID",
+      "type": "TEXT"
+     },
+     {
+      "name": "name_full",
+      "type": "TEXT"
+     },
+     {
+      "name": "city",
+      "type": "TEXT"
+     },
+     {
+      "name": "state",
+      "type": "TEXT"
+     },
+     {
+      "name": "country",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 1287,
+    "seasons": [
+     null,
+     null
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 1287,
+    "status": "same as before"
+   },
+   {
+    "table": "SeriesPost",
+    "file": "SeriesPost.csv",
+    "stored": "lahman_seriespost",
+    "columns": [
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "round",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamIDwinner",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgIDwinner",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamIDloser",
+      "type": "TEXT"
+     },
+     {
+      "name": "lgIDloser",
+      "type": "TEXT"
+     },
+     {
+      "name": "wins",
+      "type": "INTEGER"
+     },
+     {
+      "name": "losses",
+      "type": "INTEGER"
+     },
+     {
+      "name": "ties",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 440,
+    "seasons": [
+     1884,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 440,
+    "status": "same as before"
+   },
+   {
+    "table": "Teams",
+    "file": "Teams.csv",
+    "stored": "lahman_teams",
+    "columns": [
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "franchID",
+      "type": "TEXT"
+     },
+     {
+      "name": "divID",
+      "type": "TEXT"
+     },
+     {
+      "name": "Rank",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "Ghome",
+      "type": "INTEGER"
+     },
+     {
+      "name": "W",
+      "type": "INTEGER"
+     },
+     {
+      "name": "L",
+      "type": "INTEGER"
+     },
+     {
+      "name": "DivWin",
+      "type": "TEXT"
+     },
+     {
+      "name": "WCWin",
+      "type": "TEXT"
+     },
+     {
+      "name": "LgWin",
+      "type": "TEXT"
+     },
+     {
+      "name": "WSWin",
+      "type": "TEXT"
+     },
+     {
+      "name": "R",
+      "type": "INTEGER"
+     },
+     {
+      "name": "AB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "H",
+      "type": "INTEGER"
+     },
+     {
+      "name": "2B",
+      "type": "INTEGER"
+     },
+     {
+      "name": "3B",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HR",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SB",
+      "type": "INTEGER"
+     },
+     {
+      "name": "CS",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HBP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "RA",
+      "type": "INTEGER"
+     },
+     {
+      "name": "ER",
+      "type": "INTEGER"
+     },
+     {
+      "name": "ERA",
+      "type": "REAL"
+     },
+     {
+      "name": "CG",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SHO",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SV",
+      "type": "INTEGER"
+     },
+     {
+      "name": "IPouts",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HA",
+      "type": "INTEGER"
+     },
+     {
+      "name": "HRA",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BBA",
+      "type": "INTEGER"
+     },
+     {
+      "name": "SOA",
+      "type": "INTEGER"
+     },
+     {
+      "name": "E",
+      "type": "INTEGER"
+     },
+     {
+      "name": "DP",
+      "type": "INTEGER"
+     },
+     {
+      "name": "FP",
+      "type": "REAL"
+     },
+     {
+      "name": "name",
+      "type": "TEXT"
+     },
+     {
+      "name": "park",
+      "type": "TEXT"
+     },
+     {
+      "name": "attendance",
+      "type": "INTEGER"
+     },
+     {
+      "name": "BPF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "PPF",
+      "type": "INTEGER"
+     },
+     {
+      "name": "teamIDBR",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamIDlahman45",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamIDretro",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 3614,
+    "seasons": [
+     1871,
+     2025
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 3614,
+    "status": "same as before"
+   },
+   {
+    "table": "TeamsFranchises",
+    "file": "TeamsFranchises.csv",
+    "stored": "lahman_teamsfranchises",
+    "columns": [
+     {
+      "name": "franchID",
+      "type": "TEXT"
+     },
+     {
+      "name": "franchName",
+      "type": "TEXT"
+     },
+     {
+      "name": "active",
+      "type": "TEXT"
+     },
+     {
+      "name": "NAassoc",
+      "type": "TEXT"
+     }
+    ],
+    "sourceRows": 203,
+    "seasons": [
+     null,
+     null
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 203,
+    "status": "same as before"
+   },
+   {
+    "table": "TeamsHalf",
+    "file": "TeamsHalf.csv",
+    "stored": "lahman_teamshalf",
+    "columns": [
+     {
+      "name": "yearID",
+      "type": "INTEGER"
+     },
+     {
+      "name": "lgID",
+      "type": "TEXT"
+     },
+     {
+      "name": "teamID",
+      "type": "TEXT"
+     },
+     {
+      "name": "Half",
+      "type": "INTEGER"
+     },
+     {
+      "name": "divID",
+      "type": "TEXT"
+     },
+     {
+      "name": "DivWin",
+      "type": "TEXT"
+     },
+     {
+      "name": "Rank",
+      "type": "INTEGER"
+     },
+     {
+      "name": "G",
+      "type": "INTEGER"
+     },
+     {
+      "name": "W",
+      "type": "INTEGER"
+     },
+     {
+      "name": "L",
+      "type": "INTEGER"
+     }
+    ],
+    "sourceRows": 142,
+    "seasons": [
+     1892,
+     1981
+    ],
+    "encoding": "UTF-8",
+    "shortRows": 0,
+    "importedRows": 142,
+    "status": "same as before"
+   }
+  ],
+  "keptFromEarlierRelease": [],
+  "appTables": [],
+  "failed": [],
+  "notInThisDownload": [],
+  "otherFiles": [],
+  "seasons": [
+   1871,
+   2025
+  ],
+  "duplicates": [
+   {
+    "table": "AllstarFull",
+    "kind": "same playerID + yearID + gameNum + gameID",
+    "count": 46,
+    "examples": [
+     "bankhsa01, 1943, , ",
+     "barnhda01, 1943, , ",
+     "bassepe01, 1939, , ",
+     "benjaje01, 1943, , ",
+     "benjaje01, 1945, , "
+    ]
+   }
+  ],
+  "relationships": [
+   {
+    "from": "AllstarFull",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "AllstarFull",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 5,
+    "unmatchedRows": 5,
+    "examples": [
+     "1939|SAS",
+     "1937|SAS",
+     "1937|MGS",
+     "1939|BBB",
+     "1939|WAP"
+    ]
+   },
+   {
+    "from": "Appearances",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Appearances",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "AwardsManagers",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "AwardsPlayers",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "AwardsShareManagers",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "AwardsSharePlayers",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Batting",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Batting",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "BattingPost",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "BattingPost",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "CollegePlaying",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "CollegePlaying",
+    "column": "schoolID",
+    "to": "Schools",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Fielding",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Fielding",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "FieldingOF",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "FieldingOFsplit",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "FieldingOFsplit",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "FieldingPost",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "FieldingPost",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "HallOfFame",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "HomeGames",
+    "column": "park",
+    "to": "Parks",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "HomeGames",
+    "column": "year + teamkey",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Managers",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Managers",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "ManagersHalf",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "ManagersHalf",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Pitching",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Pitching",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "PitchingPost",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "PitchingPost",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Salaries",
+    "column": "playerID",
+    "to": "People",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Salaries",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "SeriesPost",
+    "column": "year + teamIDwinner",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "SeriesPost",
+    "column": "year + teamIDloser",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "Teams",
+    "column": "franchID",
+    "to": "TeamsFranchises",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   },
+   {
+    "from": "TeamsHalf",
+    "column": "year + teamID",
+    "to": "Teams",
+    "blank": 0,
+    "unmatchedIds": 0,
+    "unmatchedRows": 0,
+    "examples": []
+   }
+  ]
+ },
+ "hallOfFameAdded": [
+  {
+   "playerID": "beltrca01",
+   "name": "Carlos Beltran",
+   "year": 2026
+  },
+  {
+   "playerID": "jonesan01",
+   "name": "Andruw Jones",
+   "year": 2026
+  }
+ ],
+ "problems": []
+}

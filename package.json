@@ -1,0 +1,20 @@
+{
+  "name": "baseball-20",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "data:sample": "node scripts/build-sample.mjs",
+    "data:lahman": "node scripts/import-lahman.mjs",
+    "data:transactions": "node scripts/import-transactions.mjs",
+    "data:mlb-ids": "node scripts/match-mlb-ids.mjs",
+    "status": "node scripts/update-status.mjs",
+    "status:refresh": "node scripts/fetch-status.mjs && node scripts/update-status.mjs",
+    "audit": "node scripts/audit-players.mjs",
+    "build:preview": "node scripts/build-preview.mjs"
+  }
+}

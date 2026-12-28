@@ -1,0 +1,21 @@
+{
+  "source": "Wikipedia, 2026 Major League Baseball season, 2026 Major League Baseball All-Star Game and 2026 World Series (CC BY-SA 4.0), read 2026-12-28. Where two men played in 2026 under one name, his club's Lahman code follows the name.",
+  "awards": {
+    "Rookie of the Year": { "NL": ["Sal Stewart"], "AL": ["Kevin McGonigle"] },
+    "Cy Young Award": { "NL": ["Jacob Misiorowski"], "AL": ["Cam Schlittler"] },
+    "Most Valuable Player": { "NL": ["Pete Crow-Armstrong"], "AL": ["Yordan Alvarez"] },
+    "World Series MVP": { "ML": ["William Contreras"] },
+    "Gold Glove": {
+      "NL": ["Nolan McLean", "Gabriel Moreno", "Matt Olson", "Brice Turang", "Alex Bregman", "Geraldo Perdomo", "Jackson Chourio", "Pete Crow-Armstrong", "Corbin Carroll", "Mauricio Dubón"],
+      "AL": ["Tanner Bibee", "Dillon Dingler", "Christian Walker", "Cole Young", "Caleb Durbin", "Taylor Walls", "Cody Bellinger", "Ceddanne Rafaela", "Wilyer Abreu", "Ezequiel Duran"]
+    },
+    "Silver Slugger": {
+      "NL": ["Kyle Schwarber", "Gabriel Moreno", "Matt Olson", "Brandon Lowe", "Alex Bregman", "Elly De La Cruz", "Pete Crow-Armstrong", "Jackson Chourio", "James Wood", "Jake Bauers"],
+      "AL": ["Yordan Alvarez", "Dillon Dingler", "Pete Alonso", "Chase Meidroth", "Junior Caminero", "Bobby Witt Jr.", "Randy Arozarena", "Chase DeLauter", "Riley Greene", "Kevin McGonigle"]
+    }
+  },
+  "allStars": {
+    "AL": ["Shea Langeliers", "Vladimir Guerrero Jr.", "Ernie Clement", "Junior Caminero", "Bobby Witt Jr.", "Byron Buxton", "Aaron Judge", "Mike Trout", "Yordan Alvarez", "Dillon Dingler", "Adley Rutschman", "Willson Contreras", "Nick Kurtz", "Munetaka Murakami", "Ben Rice", "Travis Bazzana", "Miguel Vargas", "Kevin McGonigle", "Randy Arozarena", "Cody Bellinger", "Riley Greene", "Tristan Peters", "Ceddanne Rafaela", "Yandy Díaz", "Bryan Baker", "Dylan Cease", "Aroldis Chapman", "Jake Latz", "Nick Martinez", "Parker Messick", "Drew Rasmussen", "Joe Ryan", "Cam Schlittler", "Cade Smith", "Ranger Suárez", "Louie Varland", "Justin Verlander", "Michael Wacha"],
+    "NL": ["Drake Baldwin", "Freddie Freeman", "Ozzie Albies", "Max Muncy|LAN", "CJ Abrams", "Brandon Marsh", "Andy Pages", "Juan Soto", "Shohei Ohtani", "William Contreras", "Hunter Goodman", "Bryce Harper", "Matt Olson", "Luis Arráez", "Sal Stewart", "Otto Lopez", "Corbin Carroll", "Pete Crow-Armstrong", "Jordan Walker", "James Wood", "Iván Herrera", "Kyle Schwarber", "Braxton Ashcraft", "Chase Burns", "Jhoan Duran", "Foster Griffin", "Raisel Iglesias", "Jesús Luzardo", "Max Meyer", "Mason Miller", "Jacob Misiorowski", "Riley O'Brien", "Eduardo Rodriguez", "Chris Sale", "Cristopher Sánchez", "Paul Skenes", "Logan Webb", "Justin Wrobleski", "Yoshinobu Yamamoto"]
+  }
+}
